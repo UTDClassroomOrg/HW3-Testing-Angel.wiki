@@ -1,4 +1,5 @@
 ## a. (10 pts) Write a brief functional description for the function. 
+The code seems to be taking the first 'k' elements of a list and getting the average of them.
 ## b. (10 pts) Generate functional test case based on functional description.
 ## c. (10 pts) Identify and specify the partitions and generate partition test cases.
 ## d. (10 pts) Generate boundary value test cases.
