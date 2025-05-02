@@ -1,0 +1,1 @@
+The average method computes the average
