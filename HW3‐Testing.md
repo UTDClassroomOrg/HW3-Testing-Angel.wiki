@@ -2,13 +2,20 @@
 The function takes two parameters one an int value k, and the other an int array list. The function seems to be taking the first k elements of an integer array list and getting the average of them.
 * It first determines n, which is the minimum value between k and the array's length, to avoid out-of-bounds errors.
 * If n is greater than 0, it sums the first n elements of the array and then divides the total sum by n to compute the average.
-* If n is 0 (meaning either k is 0 or the list is empty), it returns 0 immediately without performing any addition or division.
+* If n is 0 (meaning either k is 0 or the list is empty), it returns 0 immediately without performing any addition or division as average is initialized as 0.
 
 ### b. Generate functional test case based on functional description.
-
+Functional testing provides the appropriate input and verifies the output against the functional requirements of the application.<br/>
+In this case we plug in valid **k** and **int[] list** and make sure the correct output is given. Here are some test cases:
+|Test Case|Input|Expected Output|Explaination|
+|-|-|-|-|
+|1|k = 0, list = [1,2,3,4]|average = 0|k is the minimum value therefore n = 0, therefore the initial value of average is outputted since it fails to enter the if statement.|
+|2|k = 2, list = []|average = 0|list.length is the minimum value therefore n = 0, therefore the initial value of average is outputted since it fails to enter the if statement.|
+|3|k = 2, list = [3,5,8,9]|average = 4|k is the minimum value then the average is calculated by first 2 elements of the array.|
+|4|k = 3, list = [2,2]|average = 2|list.length is the minimum value therefore n = 2, and the average is computed for the first 2 elements.|
 
 ### c. Identify and specify the partitions and generate partition test cases.
-Partitioned inputs by their possible behaviors, we only have two inputs which are:  
+Partition inputs by their possible behaviors, since we only have two inputs which are:  
 * k: # of elements to be averaged
 * int[] list: array of integers
 
@@ -26,13 +33,17 @@ Partitions based on element values(positive/negative)
 2. All negative values
 3. Mixed values
 
-Examples:
+Test Case Examples:
 |Test Case|Partitions|Inputs|Expected Outputs|
 |-|-|-|-|
 |1|k = 0, list.length > 0, all positive|k = 0, list = [1,2,3,4]|average = 0|
+|2|k > list.length, list.length = 0, all positive|k = 4, list = 0|average = 0|
+|3|0 < k < length.lsit, list.length > 0, all positive|k = 3, list = [2,3,4,8,10]|average = 3|
+|4|k > list.length, list.length > 0, all positive|k = 10, list = [1,2,3,4]|average = 2|   
 
 ### d. Generate boundary value test cases.
-
+Boundary value testing checks for the input values near the boundary that have a higher chance of error.<br/>
+Test Case Examples:
 
 ### e. Implement the average function in a class Average and generate test cases using Junit. (Please also submit this part of the assignment in your individual GitHub classroom code)
 
