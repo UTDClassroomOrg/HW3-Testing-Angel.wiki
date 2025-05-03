@@ -66,6 +66,7 @@ Test Case Examples:
 * Failure 2: For the second test case failure testAverageEmptyList, this fails because the average is initialized with one rather than zero. So, one is returned as the value of average after failing to enter the if statement. 
 * Failure 3: For the last test case failure testAverageZeroK, this fails because the average is initialized with one rather than zero. So, one is returned as the value of average after failing to enter the if statement.
 <br/>
+
 **All of these failures can be fixed by initializing the value of average with zero.**
 
 ### g. Measure the code coverage using a code coverage tools such as EclEmma. Your test case must achieve 100% branch coverage.
