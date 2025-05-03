@@ -13,6 +13,8 @@ In this case we plug in valid **k** and **int[] list** and make sure the correct
 |2|k = 2, list = []|average = 0|list.length is the minimum value therefore n = 0, therefore the initial value of average is outputted since it fails to enter the if statement.|
 |3|k = 2, list = [3,5,8,9]|average = 4|k is the minimum value then the average is calculated by first 2 elements of the array.|
 |4|k = 3, list = [2,2]|average = 2|list.length is the minimum value therefore n = 2, and the average is computed for the first 2 elements.|
+|5|k = 1, list = [10]|average = 10|list.length = k so minimum value is one therefore n = 1, the average equals the only element in array.|
+  
 
 ### c. Identify and specify the partitions and generate partition test cases.
 Partition inputs by their possible behaviors, since we only have two inputs which are:  
@@ -39,7 +41,9 @@ Test Case Examples:
 |1|k = 0, list.length > 0, all positive|k = 0, list = [1,2,3,4]|average = 0|
 |2|k > list.length, list.length = 0, all positive|k = 4, list = 0|average = 0|
 |3|0 < k < length.lsit, list.length > 0, all positive|k = 3, list = [2,3,4,8,10]|average = 3|
-|4|k > list.length, list.length > 0, all positive|k = 10, list = [1,2,3,4]|average = 2|   
+|4|k > list.length, list.length > 0, all positive|k = 10, list = [1,2,3,4]|average = 2|
+|5|0 < k < list.length, list.length > 0, all negative|k = 4, list = [-2,-4,-6,-8]|average = -5|
+|6|0 < k < list.length, list.length > 0, mixed values|k = 3, list = [1,-3,9]|average = 2|    
 
 ### d. Generate boundary value test cases.
 Boundary value testing checks for the input values near the boundary that have a higher chance of error.<br/>
@@ -53,7 +57,11 @@ Identified Boundaries:
 Test Case Examples:
 |Test Case|Input|Expected Output|
 |-|-|-|
-
+|1|k = 0, list = [1,2,3,4]|average = 0|
+|2|k = 1, list = [1,2,3,4]|average = 1|
+|3|k = list.length, list = [1,2,3,4]|average = 2|
+|4|k = 2, list = []|average = 0||
+|5|k = 5, list = [4]|average = 4||
 
 ### e. Implement the average function in a class Average and generate test cases using Junit. (Please also submit this part of the assignment in your individual GitHub classroom code)
 
