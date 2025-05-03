@@ -43,22 +43,30 @@ Test Case Examples:
 
 ### d. Generate boundary value test cases.
 Boundary value testing checks for the input values near the boundary that have a higher chance of error.<br/>
+Identified Boundaries:
+* k = 0 (minimum allowed value of k)
+* k = 1 (just above the minimum)
+* k = list.length (maximum value without overflow)
+* list.length = 0 (empty list)
+* list.length = 1 (smallest non-empty list)
+
 Test Case Examples:
 
 ### e. Implement the average function in a class Average and generate test cases using Junit. (Please also submit this part of the assignment in your individual GitHub classroom code)
 
 ### f. Compile and run the test cases. Record any failures and errors that are reported. Analyze and briefly explain why each of the failures and errors occurs and how you fix them. Correct all the failures and errors until the CUT (Component Under Test) passes all the test cases.
-1. In case there is no failure, please inject a fault yourself and complete the section f. (That means you need to inject a fault in this average method, and see if your tests can find the fault. For example, instead of i=0, change the code to i=1, or instead of min , use max .. these faults cause the function to not behave as you describe in the section a, and since you design your tests according to this description , your test should be able to reveal the fault and fail. but if your test did not fail after you inject the fault, then you need to redesign and add a new test to reveal your injected fault.)
+> _**1. In case there is no failure, please inject a fault yourself and complete the section f. (That means you need to inject a fault in this average method, and see if your tests can find the fault. For example, instead of i=0, change the code to i=1, or instead of min , use max .. these faults cause the function to not behave as you describe in the section a, and since you design your tests according to this description , your test should be able to reveal the fault and fail. but if your test did not fail after you inject the fault, then you need to redesign and add a new test to reveal your injected fault.)**_
 
 ![image](https://github.com/user-attachments/assets/4e5da24e-a963-487c-aeef-55df3e56b7d4)
 
-* Failure 1: 
-* Failure 2:
-* Failure 3:
+* Failure 1: For the first test case failure testAverageNormal, this fails because the average is initialized with one rather than zero. So, the value of the first element is added to the average changing the average in this case **average = (1 + 2)/ 1 = 3** when the expected output would be **average = 2 / 1 = 2**
+* Failure 2: For the second test case failure testAverageEmptyList, this fails because the average is initialized with one rather than zero. So, one is returned as the value of average after failing to enter the if statement. 
+* Failure 3: For the last test case failure testAverageZeroK, this fails because the average is initialized with one rather than zero. So, one is returned as the value of average after failing to enter the if statement. 
+All of these failures can be fixed by initializing the value of average with zero.
 
 ### g. Measure the code coverage using a code coverage tools such as EclEmma. Your test case must achieve 100% branch coverage.
-1. Cobertura is described in Appendix C
-2. EclEmma is a Java code coverage analysis for the Eclipse IDE. Check http://www.eclemma.org/ for updates, documentation and support.
+> _**1. Cobertura is described in Appendix C**_ <br/>
+> _**2. EclEmma is a Java code coverage analysis for the Eclipse IDE. Check http://www.eclemma.org/ for updates, documentation and support.**_
 
 * Here is averageTest.java being run using EclEmma after all fixes we made:
 ![image](https://github.com/user-attachments/assets/07dea974-37b0-456b-ae7a-3535e13676bb)
