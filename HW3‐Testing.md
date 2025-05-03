@@ -8,9 +8,28 @@ The function takes two parameters one an int value k, and the other an int array
 
 
 ### c. Identify and specify the partitions and generate partition test cases.
-Partitioned 
-* k:
-* int[] list: 
+Partitioned inputs by their possible behaviors, we only have two inputs which are:  
+* k: # of elements to be averaged
+* int[] list: array of integers
+
+Partitions based on **k**:
+1. K = 0 
+2. K > list.length
+3. 0 < k $\le$ list.length
+
+Partitions based on **int[] list**:
+1. list.length = 0(empty list)
+2. list.length > 0(has stuff)
+
+Partitions based on element values(positive/negative)
+1. All positive values
+2. All negative values
+3. Mixed values
+
+Examples:
+|Test Case|Partitions|Inputs|Expected Outputs|
+|-|-|-|-|
+|1|k = 0, list.length > 0, all positive|k = 0, list = [1,2,3,4]|average = 0|
 
 ### d. Generate boundary value test cases.
 
