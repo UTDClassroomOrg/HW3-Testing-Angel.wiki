@@ -1,5 +1,5 @@
 ### a. Write a brief functional description for the function. 
-The code seems to be taking the first 'k' elements of an integer array list and getting the average of them.
+The function takes two parameters one an int value k, and the other an int array list. The function seems to be taking the first k elements of an integer array list and getting the average of them.
 * It first determines n, which is the minimum value between k and the array's length, to avoid out-of-bounds errors.
 * If n is greater than 0, it sums the first n elements of the array and then divides the total sum by n to compute the average.
 * If n is 0 (meaning either k is 0 or the list is empty), it returns 0 immediately without performing any addition or division.
@@ -8,7 +8,9 @@ The code seems to be taking the first 'k' elements of an integer array list and 
 
 
 ### c. Identify and specify the partitions and generate partition test cases.
-
+Partitioned 
+* k:
+* int[] list: 
 
 ### d. Generate boundary value test cases.
 
