@@ -51,6 +51,9 @@ Identified Boundaries:
 * list.length = 1 (smallest non-empty list)
 
 Test Case Examples:
+|Test Case|Input|Expected Output|
+|-|-|-|
+
 
 ### e. Implement the average function in a class Average and generate test cases using Junit. (Please also submit this part of the assignment in your individual GitHub classroom code)
 
