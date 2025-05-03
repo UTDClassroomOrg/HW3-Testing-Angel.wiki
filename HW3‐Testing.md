@@ -49,7 +49,13 @@ Test Case Examples:
 
 ### f. Compile and run the test cases. Record any failures and errors that are reported. Analyze and briefly explain why each of the failures and errors occurs and how you fix them. Correct all the failures and errors until the CUT (Component Under Test) passes all the test cases.
 1. In case there is no failure, please inject a fault yourself and complete the section f. (That means you need to inject a fault in this average method, and see if your tests can find the fault. For example, instead of i=0, change the code to i=1, or instead of min , use max .. these faults cause the function to not behave as you describe in the section a, and since you design your tests according to this description , your test should be able to reveal the fault and fail. but if your test did not fail after you inject the fault, then you need to redesign and add a new test to reveal your injected fault.)
+* Failure 1: As the failures are caused by the average being initialized with one instead of zero.
+![image](https://github.com/user-attachments/assets/b2e5aa6e-588a-4a81-b1c4-b77f5dc1c634)
+
 
 ### g. Measure the code coverage using a code coverage tools such as EclEmma. Your test case must achieve 100% branch coverage.
 1. Cobertura is described in Appendix C
 2. EclEmma is a Java code coverage analysis for the Eclipse IDE. Check http://www.eclemma.org/ for updates, documentation and support.
+
+* Here is averageTest.Java being run using EclEmma after all fixes we made:
+![image](https://github.com/user-attachments/assets/07dea974-37b0-456b-ae7a-3535e13676bb)
